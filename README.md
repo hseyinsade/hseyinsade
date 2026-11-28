@@ -22,7 +22,7 @@ Currently at **Atmosware (Turkcell Group)**, working on [fizy](https://fizy.com)
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,angular,tauri,rust,tailwind,sass,redux,supabase,firebase,django,git&perline=15" alt="TypeScript, JavaScript, React, Next.js, Vue, Angular, Tauri, Rust, Tailwind CSS, Sass, Redux, Supabase, Firebase, Django, Git" />
 </p>
 
-Also: Zustand, NgRx, React Query, tRPC · shadcn/ui, Material UI, Ant Design · Cypress, Storybook, SonarQube · Shaka Player, Video.js · Monorepo, Atomic Design · Claude Code, Codex
+Also: Zustand, NgRx, React Query, tRPC · shadcn/ui, Material UI, Ant Design · Cypress, Storybook, SonarQube · Shaka Player, Video.js · Monorepo, Atomic Design · Claude Code, Codex, Cursor, Copilot
 
 ### Contact
 
