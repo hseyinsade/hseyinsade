@@ -1,49 +1,29 @@
-<h2 align="center">Hi 👋, I'm SADE</h2>
-<h3 align="center">I'm interested in Frontend technologies.</h3>
+<h2>Hi, I'm Huseyin Sade 👋</h2>
 
----
+**Frontend Developer · Istanbul**
 
-### 🚀 Languages and Tools
+Computer engineer working with React, Next.js and TypeScript since 2018. I build music & video streaming, e-commerce and telecom products end to end.
 
-<table>
-  <tr>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" width="40"/></td>
-    <td><img src="https://angular.io/assets/images/logos/angular/angular.svg" width="40"/></td>
-  </tr>
-  <tr>
-    <td><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40"/></td>
-    <td><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40"/></td>
-    <td><img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40"/></td>
-  </tr>
-</table>
+Currently at **Atmosware (Turkcell Group)**, working on [fizy](https://fizy.com): the web app with Next.js and TypeScript, the desktop app with Rust and Tauri, and the admin panel with Refine.
 
+### Selected work
 
----
+| Product | What I did |
+| --- | --- |
+| [fizy](https://fizy.com) | Turkcell's music, podcast and video platform — web app, desktop app (Tauri) and admin panel |
+| [TV+](https://tvplus.com.tr) | Live TV and on-demand video — player layer with Shaka Player, Video.js and Widevine DRM |
+| [LC Waikiki](https://www.lcw.com) | E-commerce frontend and the [marketplace seller portal](https://sellerportal.lcwaikiki.com), on a Storybook component library |
+| [Fizz](https://fizz.ca) | CMS and CRM interfaces for Videotron's digital mobile and internet brand |
+| [Maraton Academy](https://maratonacademy.com) | Exam-prep portal with a realtime classroom, exam module and payments |
 
-
-### 🌐 Connect with me
+### Stack
 
 <p>
-  <a href="https://codepen.io/hseyinsade"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" width="40"/></a>
-  <a href="https://linkedin.com/in/huseyinsade"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40"/></a>
-  <a href="https://stackoverflow.com/users/huseyinsade"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" width="40"/></a>
-  <a href="https://codesandbox.com/hseyinsade"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" width="40"/></a>
-  <a href="https://medium.com/@huseyinsade"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" width="40"/></a>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,angular,tauri,rust,tailwind,sass,redux,supabase,firebase,django,git&perline=15" alt="TypeScript, JavaScript, React, Next.js, Vue, Angular, Tauri, Rust, Tailwind CSS, Sass, Redux, Supabase, Firebase, Django, Git" />
 </p>
 
-📫 **[info@huseyinsade.dev](mailto:info@huseyinsade.dev)**
+Also: Zustand, NgRx, React Query, tRPC · shadcn/ui, Material UI, Ant Design · Cypress, Storybook, SonarQube · Shaka Player, Video.js · Monorepo, Atomic Design · Claude Code, Codex
 
----
+### Contact
 
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hseyinsade&" />
-</p>
+🌐 [huseyinsade.dev](https://huseyinsade.dev) · 💼 [LinkedIn](https://www.linkedin.com/in/huseyinsade) · 📫 [info@huseyinsade.dev](mailto:info@huseyinsade.dev)
